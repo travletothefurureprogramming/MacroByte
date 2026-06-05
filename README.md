@@ -15,6 +15,11 @@ It is specifically tailored to speed up my programming workflow with automated s
 
 ## 📸 Design & Gallery
 
+### 3D Render / Completed Macropad
+<img width="851" height="647" alt="Screenshot 2026-06-05 183815" src="https://github.com/user-attachments/assets/beeb2300-fa5f-4653-92a9-17e2818c783d" />
+<img width="1043" height="802" alt="Screenshot 2026-06-05 183806" src="https://github.com/user-attachments/assets/ea9006c2-e8b1-40a4-9e83-e0597cea75ce" />
+
+
 ### Schematic Diagram
 <img width="391" height="323" alt="Screenshot 2026-06-05 183433" src="https://github.com/user-attachments/assets/a205e291-e45c-4488-a526-26f1917e730c" />
 
