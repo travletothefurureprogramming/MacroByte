@@ -1,4 +1,4 @@
-# 🚀 MacroByte - My Custom 3-Key Macropad
+# MacroByte - My Custom 3-Key Macropad
 
 Welcome to my custom DIY Hackpad project! This is a compact, 3-key mechanical macropad designed from scratch using **KiCad** for the PCB, **Fusion 360** for the case, and programmed in Python using the **KMK Firmware** over CircuitPython.
 
@@ -6,14 +6,14 @@ It is specifically tailored to speed up my programming workflow with automated s
 
 ---
 
-## 🛠️ Features & Shortcuts
+## Features & Shortcuts
 * **Key 1:** Quick Copy (`Ctrl + C`)
 * **Key 2:** Automated Git Push (`git push` + Auto-Enter)
 * **Key 3:** Toggle Code Comment (`Ctrl + /`)
 
 ---
 
-## 📸 Design & Gallery
+## Design & Gallery
 
 ### 3D Render / Completed Macropad
 <img width="851" height="647" alt="Screenshot 2026-06-05 183815" src="https://github.com/user-attachments/assets/beeb2300-fa5f-4653-92a9-17e2818c783d" />
@@ -34,7 +34,7 @@ It is specifically tailored to speed up my programming workflow with automated s
 
 ---
 
-## 📊 Bill of Materials (BOM)
+## Bill of Materials (BOM)
 
 | Component | Quantity | Description | Source / Link |
 | :--- | :---: | :--- | :--- |
@@ -47,7 +47,7 @@ It is specifically tailored to speed up my programming workflow with automated s
 
 ---
 
-## 💻 Firmware Setup
+## Firmware Setup
 
 This macropad runs on **KMK Firmware** via **CircuitPython**.
 
@@ -58,5 +58,5 @@ This macropad runs on **KMK Firmware** via **CircuitPython**.
 
 ---
 
-## 👥 Credits
+## Credits
 Project created as part of the Hack Club Hackpad initiative.
